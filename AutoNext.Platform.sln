@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoNext.Platform.API", "AutoNext.Platform.API\AutoNext.Platform.API.csproj", "{BC5D54B9-465D-4EBC-AEB3-9B5BE378B529}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC5D54B9-465D-4EBC-AEB3-9B5BE378B529}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC5D54B9-465D-4EBC-AEB3-9B5BE378B529}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC5D54B9-465D-4EBC-AEB3-9B5BE378B529}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC5D54B9-465D-4EBC-AEB3-9B5BE378B529}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7A5619A0-0DE0-4F2B-860A-60519647A795}
+	EndGlobalSection
+EndGlobal
